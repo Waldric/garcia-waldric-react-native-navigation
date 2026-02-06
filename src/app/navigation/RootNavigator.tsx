@@ -23,8 +23,6 @@ export default function RootNavigator() {
 
   const headerBackgroundColor = isLight ? "#FFFFFF" : theme.colors.background;
 
-  const headerDividerColor = isLight ? "#E5E7EB" : theme.colors.textSecondary;
-
   const PRODUCTS_STORAGE_KEY = "@products_inventory";
 
   useEffect(() => {

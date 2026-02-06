@@ -27,7 +27,6 @@ export default function HomeScreen({ navigation }: HomeScreenProps) {
   const cartContext = useContext(CartContext);
   const { theme, toggleTheme, themeMode } = useTheme();
   const insets = useSafeAreaInsets();
-  const isDark = themeMode === "dark";
 
   if (!cartContext) {
     throw new Error("HomeScreen must be used within CartProvider");
